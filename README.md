@@ -1,6 +1,36 @@
-# TypeScript Comments
+# Comments in TypeScript
 
-This repository explains the types of comments used in TypeScript.
+Compare inline and block comments with the JavaScript output.
+
+[![CI](https://github.com/Sohail-AI-Architect/comments_in_typescript/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/comments_in_typescript/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-ISC-166534)
+
+[Check runs](https://github.com/Sohail-AI-Architect/comments_in_typescript/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/comments_in_typescript/issues)
+
+## How it works
+
+The TypeScript source and emitted JavaScript illustrate how notes sit alongside executable code.
+
+## Run locally
+
+Use Node.js 24 and npm.
+
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/comments_in_typescript.git
+cd comments_in_typescript
+npm ci --ignore-scripts
+node main.js
+~~~
+
+Compare `main.ts` and `main.js` to see which lines execute.
+
+No environment keys are required for this example.
+
+## Verify changes
+
+~~~sh
+npm ci --ignore-scripts
+node --check main.js
+~~~
 
 ## 1. Single-line Comments
 ```ts
